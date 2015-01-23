@@ -1,21 +1,7 @@
 #Sitemap
 
-* Dashboard
-* Queue
-* Patients
-	* List
-	* Add
-	* Single
-		* View
-		* Edit
-* Schedule
-	* New Appointment
-	* Edit availability
-* Marketing
-	* List - upcoming/history
-	* Send notification
-	* Schedule new
-	* Settings
+## Management
+* Dashboard - Management
 * Doctors
 	* List
 	* Add
@@ -28,6 +14,32 @@
 	* Single
 		* View
 		* Edit
+* Marketing
+	* List - upcoming/history
+	* Send notification
+	* Schedule new
+	* Settings
+* Invoices/Payments
+	* List
+	* Add
+	* View
+		* Single
+		* Edit
+
+##Doctor
+* Dashboard - Doctor
+
+## Both Management && Doctor
+* Queue
+* Patients
+	* List
+	* Add
+	* Single
+		* View
+		* Edit
+* Schedule
+	* New Appointment
+	* Edit availability
 * Documents
 	* List
 	* Add
@@ -35,12 +47,6 @@
 		* Single
 		* Edit
 * Recommendations
-	* List
-	* Add
-	* View
-		* Single
-		* Edit
-* Invoices/Payments
 	* List
 	* Add
 	* View
